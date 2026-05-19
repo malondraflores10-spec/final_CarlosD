@@ -1,0 +1,6 @@
+<resources>
+    <color name="brand_blue">#2F9FE0</color>
+    <color name="header_blue">#2F4356</color>
+    <color name="screen_background">#F7F8FA</color>
+    <color name="field_line">#767676</color>
+</resources>

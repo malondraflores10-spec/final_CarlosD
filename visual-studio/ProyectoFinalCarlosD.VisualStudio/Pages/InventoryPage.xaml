@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoFinalCarlosD.VisualStudio.Pages.InventoryPage"
+             Title="Inventory"
+             BackgroundColor="{AppThemeBinding Light=#F6F8FA, Dark=#111827}">
+    <ScrollView HorizontalOptions="Fill">
+        <VerticalStackLayout Padding="24" Spacing="18" MaximumWidthRequest="560" HorizontalOptions="Fill">
+            <VerticalStackLayout Spacing="4">
+                <Label Text="Inventory"
+                       FontSize="30"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#102A43, Dark=#F9FAFB}" />
+                <Label x:Name="CountLabel"
+                       Text="Inventory records: 0"
+                       FontSize="15"
+                       TextColor="{AppThemeBinding Light=#52616B, Dark=#CBD5E1}" />
+            </VerticalStackLayout>
+
+            <Border BackgroundColor="{AppThemeBinding Light=White, Dark=#1F2937}"
+                    Stroke="{AppThemeBinding Light=#D6DEE6, Dark=#374151}"
+                    StrokeShape="RoundRectangle 8"
+                    HorizontalOptions="Fill"
+                    Padding="20">
+                <VerticalStackLayout Spacing="14" HorizontalOptions="Fill">
+                    <Entry x:Name="UpcEntry"
+                           Placeholder="UPC"
+                           HorizontalOptions="Fill"
+                           Keyboard="Numeric" />
+
+                    <Entry x:Name="DescriptionEntry"
+                           HorizontalOptions="Fill"
+                           Placeholder="Description" />
+
+                    <Entry x:Name="UnitsEntry"
+                           Placeholder="Units"
+                           HorizontalOptions="Fill"
+                           Keyboard="Numeric" />
+
+                    <Entry x:Name="PriceEntry"
+                           Placeholder="Price"
+                           HorizontalOptions="Fill"
+                           Keyboard="Numeric" />
+
+                    <Entry x:Name="SizeEntry"
+                           HorizontalOptions="Fill"
+                           Placeholder="Size" />
+
+                    <Button Text="SAVE ITEM"
+                            HorizontalOptions="Fill"
+                            Clicked="OnSaveClicked" />
+
+                    <Button Text="GO BACK"
+                            HorizontalOptions="Fill"
+                            BackgroundColor="{AppThemeBinding Light=#52616B, Dark=#64748B}"
+                            Clicked="OnGoBackClicked" />
+
+                    <Label x:Name="MessageLabel"
+                           Text=""
+                           FontSize="13"
+                           TextColor="{AppThemeBinding Light=#166534, Dark=#86EFAC}" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProyectoFinalCarlosD.VisualStudio.Pages.MenuPage"
+             Title="Menu"
+             BackgroundColor="{AppThemeBinding Light=#F6F8FA, Dark=#111827}">
+    <VerticalStackLayout Padding="24" Spacing="18" MaximumWidthRequest="520" HorizontalOptions="Fill" VerticalOptions="Center">
+        <Label Text="Menu"
+               FontSize="32"
+               FontAttributes="Bold"
+               TextColor="{AppThemeBinding Light=#102A43, Dark=#F9FAFB}" />
+
+        <Border BackgroundColor="{AppThemeBinding Light=White, Dark=#1F2937}"
+                Stroke="{AppThemeBinding Light=#D6DEE6, Dark=#374151}"
+                StrokeShape="RoundRectangle 8"
+                HorizontalOptions="Fill"
+                Padding="20">
+            <VerticalStackLayout Spacing="14" HorizontalOptions="Fill">
+                <Button Text="INVENTORY"
+                        HorizontalOptions="Fill"
+                        Clicked="OnInventoryClicked" />
+
+                <Button Text="USERS"
+                        HorizontalOptions="Fill"
+                        Clicked="OnUsersClicked" />
+
+                <Button Text="EXIT"
+                        HorizontalOptions="Fill"
+                        Clicked="OnExitClicked" />
+            </VerticalStackLayout>
+        </Border>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+captures/
+
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.rsuser
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+._*
+
+# Generated archives
+*.apk
+*.aab
